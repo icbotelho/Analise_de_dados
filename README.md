@@ -28,10 +28,6 @@ Categoria de IMC (BMI Category) : A categoria de IMC da pessoa (ex.: Abaixo do p
 
 Pressão arterial (Blood Pressure): A medida da pressão arterial da pessoa, indicada como pressão sistólica sobre pressão diastólica.
 
-Frequência cardíaca (Heart Rate): A frequência cardíaca em repouso da pessoa, em batimentos por minuto. Passos diários: O número de passos que a pessoa dá por dia.
-
-Distúrbio do sono (Sleep Disorder): Presença ou ausência de distúrbio do sono na pessoa (Nenhum, Insônia, Apneia do sono).
-
 ## Objetivos da análise 
 1. Encontrar as variáveis que mais impactam na qualidade do sono de um indivíduo
 2. Clusterizar a base
