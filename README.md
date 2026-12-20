@@ -53,9 +53,9 @@ Distúrbio do sono (Sleep Disorder): Presença ou ausência de distúrbio do son
   
 * Apresentação: Resposta aos 3 cenários propostos
  (gráficos) 
- > Matriz de correlação
- > barras
- > bloxplot de cada gênero no recorte de idade proposto? 
+   > Matriz de correlação | 
+   > barras | 
+   > bloxplot de cada gênero no recorte de idade proposto? 
 
 
 
