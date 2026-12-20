@@ -14,10 +14,10 @@ A fonte possui 10 atributos, documentadas abaixo:
 * Ocupação (Occupation): A ocupação ou profissão da pessoa.
 * Duração do sono (Sleep Duration): O número de horas que a pessoa dorme por dia.
 * Qualidade do sono (Quality of Sleep): Uma avaliação subjetiva da qualidade do sono, variando de 1 a 10.
-*Nível de atividade física (Physical Activity Level): O número de minutos que a pessoa dedica à atividade física diariamente.
-*Nível de estresse (Stress Level): Uma avaliação subjetiva do nível de estresse vivenciado pela pessoa, variando de 1 a 10.
-*Categoria de IMC (BMI Category) : A categoria de IMC da pessoa (ex.: Abaixo do peso, Peso normal, Sobrepeso).
-*Pressão arterial (Blood Pressure): A medida da pressão arterial da pessoa, indicada como pressão sistólica sobre pressão diastólica.
+* Nível de atividade física (Physical Activity Level): O número de minutos que a pessoa dedica à atividade física diariamente.
+* Nível de estresse (Stress Level): Uma avaliação subjetiva do nível de estresse vivenciado pela pessoa, variando de 1 a 10.
+* Categoria de IMC (BMI Category) : A categoria de IMC da pessoa (ex.: Abaixo do peso, Peso normal, Sobrepeso).
+* Pressão arterial (Blood Pressure): A medida da pressão arterial da pessoa, indicada como pressão sistólica sobre pressão diastólica.
 
 ## Objetivos da análise 
 1. Encontrar as variáveis que mais impactam na qualidade do sono de um indivíduo
