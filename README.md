@@ -28,21 +28,9 @@ A fonte possui 10 atributos, documentadas abaixo:
 * Definição do problema: Entender o comportamento de sono da amostra
 * Coleta e análise de dados: Dataset escolhido no Kaggle
 * Pré-processamento: Tratar dados faltantes, incompletos e identificação de métricas básicas sobre os dados
-
-> describe na tabela 
-> contagem de registros
-> média, media, moda
-
 * Análise: Processamento e modelagem dos dados
-  > correlação
-  > k-means
-  > filtros via query
-  
 * Apresentação: Resposta aos 3 cenários propostos
- (gráficos) 
-   > Matriz de correlação | 
-   > barras | 
-   > bloxplot de cada gênero no recorte de idade proposto? 
+
 
 
 
