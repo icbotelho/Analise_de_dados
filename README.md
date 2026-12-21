@@ -3,12 +3,12 @@ Diretório destino a disciplina de Análise de dados e Boas Práticas
 
 ## Base de dados 
 
-O dataset escolhido para o projeto foi 'Saúde do sono e estilo de vida' (em tradução livre) na plaforma Kaggle através do link:
+O dataset escolhido para o projeto foi 'Saúde do sono e estilo de vida' (em tradução livre) na plataforma Kaggle através do link:
 https://www.kaggle.com/datasets/srisyra02/sleep-health-and-lifestyle-dataset/data
 Baixado em 17/12/2026.
 Os dados não recorte temporal, tratam-se de observações onde cada linha é um indivíduo e as colunas trazem informações quantitativa e qualitativas.
 
-A fonte possui 10 atributos, documentadas abaixo:
+A fonte possui 10 atributos, descritas abaixo:
 
 * ID da pessoa (Person ID): Um identificador para cada indivíduo.
 * Gênero (Gender): O gênero da pessoa (Masculino/Feminino).
