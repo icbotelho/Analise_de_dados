@@ -6,7 +6,7 @@ Diretório destino a disciplina de Análise de dados e Boas Práticas
 O dataset escolhido para o projeto foi 'Saúde do sono e estilo de vida' (em tradução livre) na plataforma Kaggle através do link:
 https://www.kaggle.com/datasets/srisyra02/sleep-health-and-lifestyle-dataset/data
 Baixado em 17/12/2026.
-Os dados não recorte temporal, tratam-se de observações onde cada linha é um indivíduo e as colunas trazem informações quantitativa e qualitativas.
+Os dados não tem recorte temporal, tratam-se de observações onde cada linha é um indivíduo e as colunas trazem informações quantitativa e qualitativas.
 
 A fonte possui 10 atributos, descritas abaixo:
 
@@ -18,7 +18,7 @@ A fonte possui 10 atributos, descritas abaixo:
 * Qualidade do sono (Quality of Sleep): Uma avaliação subjetiva da qualidade do sono, variando de 1 a 10.
 * Nível de atividade física (Physical Activity Level): O número de minutos que a pessoa dedica à atividade física diariamente.
 * Nível de estresse (Stress Level): Uma avaliação subjetiva do nível de estresse vivenciado pela pessoa, variando de 1 a 10.
-* Categoria de IMC (BMI Category) : A categoria de IMC da pessoa (ex.: Abaixo do peso, Peso normal, Sobrepeso).
+* Categoria de IMC (BMI Category) : A categoria de IMC da pessoa (ex.: Peso normal, Sobrepeso, obeso).
 * Pressão arterial (Blood Pressure): A medida da pressão arterial da pessoa, indicada como pressão sistólica sobre pressão diastólica.
 
 ## Objetivos da análise 
@@ -30,6 +30,7 @@ A fonte possui 10 atributos, descritas abaixo:
 * Definição do problema: Entender o comportamento de sono da amostra
 * Coleta e análise de dados: Dataset escolhido no Kaggle
 * Pré-processamento: identificação de variáveis, tipos de dados, checagem de nulos e métricas básicas sobre os dados
+* Ajustes na base: substituição/agrupamento na classificação de IMc | separação da coluna de pressão arterial no modelo x/y em 2 colunas numéricas distintas
 * Análise: Processamento e modelagem dos dados
 * Apresentação: Resposta aos 3 cenários propostos
 
