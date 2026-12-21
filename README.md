@@ -5,6 +5,8 @@ Diretório destino a disciplina de Análise de dados e Boas Práticas
 
 O dataset escolhido para o projeto foi 'Saúde do sono e estilo de vida' (em tradução livre) na plaforma Kaggle através do link:
 https://www.kaggle.com/datasets/srisyra02/sleep-health-and-lifestyle-dataset/data
+Baixado em 17/12/2026.
+Os dados não recorte temporal, tratam-se de observações onde cada linha é um indivíduo e as colunas trazem informações quantitativa e qualitativas.
 
 A fonte possui 10 atributos, documentadas abaixo:
 
@@ -27,10 +29,12 @@ A fonte possui 10 atributos, documentadas abaixo:
 ## Etapas do projeto
 * Definição do problema: Entender o comportamento de sono da amostra
 * Coleta e análise de dados: Dataset escolhido no Kaggle
-* Pré-processamento: Tratar dados faltantes, incompletos e identificação de métricas básicas sobre os dados
+* Pré-processamento: identificação de variáveis, tipos de dados, checagem de nulos e métricas básicas sobre os dados
 * Análise: Processamento e modelagem dos dados
 * Apresentação: Resposta aos 3 cenários propostos
 
+## Declaração do uso de IA
+Foi utilizada ferramenta de IA como apoio técnico à programação e à depuração do código. A análise exploratória, as interpretações, as decisões e as conclusões são de minha autoria.
 
 
 
